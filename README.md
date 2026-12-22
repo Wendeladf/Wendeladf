@@ -1,240 +1,54 @@
-<div align="center">
+# Wendel Augusto Dias Ferreira
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=11,20,30&height=200&section=header&text=Wendel%20Augusto&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Fullstack%20Developer%20%E2%80%94%20Vue%20%C2%B7%20React%20%C2%B7%20PHP%20%C2%B7%20Python&descAlignY=58&descColor=c084fc&animation=fadeIn" />
+**Desenvolvedor Full Stack — Vue.js, Quasar, PHP e MySQL**
 
-<br/>
+Bonito, Mato Grosso do Sul, Brasil · Interesse em oportunidades remotas
 
-<br/><br/>
+[LinkedIn](https://www.linkedin.com/in/wendel-augusto-dias-ferreira-b019b82b8/) · [E-mail](mailto:wendeladf13@gmail.com)
 
-<a href="https://www.linkedin.com/in/wendel-augusto-b019b82b8">
-  <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40" />
-</a>
-&nbsp;&nbsp;
-<a href="https://br.fiverr.com/s/m58rpKx">
-  <img src="https://img.shields.io/badge/-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" height="40" />
-</a>
-&nbsp;&nbsp;
-<a href="SEU_INSTAGRAM">
-  <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="40" />
-</a>
+## Sobre mim
 
-<br/><br/>
+Atuo desde 2019 no desenvolvimento e na manutenção de sistemas para turismo e transporte. Minha principal experiência é com interfaces em **Vue.js e Quasar**, integração com **PHP e MySQL** e evolução de funcionalidades para operações reais do setor.
 
-![Profile Views](https://komarev.com/ghpvc/?username=Wendeladf&color=7C3AED&style=for-the-badge&label=VISITAS)
+Participo de soluções como **BTMS, Turista por Natureza, Allanboard e BTMS-TR**, trabalhando com cadastros, consultas, dashboards, indicadores, relatórios e integração entre sistemas. Também desenvolvo projetos de controle de acesso e aplicações pessoais para ampliar minha experiência técnica.
 
-</div>
+Sou formado em **Análise e Desenvolvimento de Sistemas pela UNIGRAN**. Gosto de entender as regras do negócio e transformá-las em funcionalidades claras, úteis e fáceis de manter.
 
----
+## Tecnologias
 
-## 👾 Sobre mim
+| Área | Tecnologias |
+| --- | --- |
+| Front-end principal | JavaScript, HTML, CSS, Vue.js 3, Quasar, Pinia, Vuex, Vue Router e Axios |
+| Back-end e dados | PHP, SQL, MySQL e APIs HTTP/JSON |
+| Ferramentas | Git, GitHub, npm, Composer, Vite, XAMPP, ESLint e Prettier |
+| Projetos complementares | React, TypeScript, Python/FastAPI, SQLite, Node.js/Express e Supabase |
 
-```yaml
-name:        Wendel Augusto Dias Ferreira
-location:    Bonito, MS — Brasil 🌿
-role:        Fullstack Developer
-experience:
-  - Vue.js / Quasar → 5 anos
-  - React / PHP / Python → 3 anos
-  - IA com LangChain + RAG → em evolução
-focus:       Modernização de sistemas legados + produtos com impacto real
-available:   Remoto (BR e internacional) · Presencial em Bonito/MS
-languages:   Português 🇧🇷 · English 🇺🇸
-```
+## Experiência em projetos
 
-> 🟣 Construo software que resolve problema de verdade — do setor público ao ecoturismo, com performance, usabilidade e resultado.
+### Sistemas de turismo e transporte
+Desenvolvimento e manutenção de interfaces e rotinas de gestão para agências, clientes, passeios, transfers, reservas, motoristas e veículos. Contribuições em dashboards, relatórios, filtros e adaptação de telas para dispositivos móveis.
 
----
+**Tecnologias:** Vue.js, Quasar, JavaScript, PHP e MySQL.
 
-## 🛠️ Stack completa
+### Controle de acesso e catracas
+Integração com equipamentos Intelbras, validação de acesso, tratamento de eventos de reconhecimento facial, vouchers, registros de entrada e saída, acompanhamento de ocupação e relatórios de movimentação.
 
-<div align="center">
+**Tecnologias:** Vue.js, PHP, MySQL, Pinia, Tailwind CSS e Chart.js.
 
-### 🎨 Frontend
+### NovelElite — projeto pessoal
+Plataforma de leitura e organização de obras e capítulos, com busca, favoritos e serviços de integração de dados. O projeto inclui uma versão inicial em Vue/Quasar e uma estrutura com React, TypeScript e Supabase.
 
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vue" width="48" height="48" alt="Vue" />
-      <br><sub><b>Vue.js</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" />
-      <br><sub><b>React</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=nuxtjs" width="48" height="48" alt="Nuxt" />
-      <br><sub><b>Nuxt.js</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
-      <br><sub><b>JavaScript</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" />
-      <br><sub><b>TypeScript</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" />
-      <br><sub><b>HTML5</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" />
-      <br><sub><b>CSS3</b></sub>
-    </td>
-  </tr>
-</table>
+**Tecnologias:** React, TypeScript, Supabase e Node.js/Express.
 
-### ⚙️ Backend
+### Gestão de clientes e cobranças — projetos complementares
+Aplicações locais com cadastro de clientes, boletos, inadimplência, dashboards e relatórios. O protótipo CatraSync utiliza integrações simuladas; há também um projeto separado de integração com Sicredi e Control iD.
 
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" />
-      <br><sub><b>PHP</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" />
-      <br><sub><b>Python</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" />
-      <br><sub><b>MySQL</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=graphql" width="48" height="48" alt="GraphQL" />
-      <br><sub><b>GraphQL</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" />
-      <br><sub><b>Redis</b></sub>
-    </td>
-  </tr>
-</table>
+**Tecnologias:** React, TypeScript, Python, FastAPI e SQLite.
 
-### 🤖 IA & DevOps
+> As experiências acima incluem sistemas profissionais e projetos locais. Nem todos possuem repositório público neste perfil.
 
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" />
-      <br><sub><b>Docker</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" />
-      <br><sub><b>Git</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" />
-      <br><sub><b>GitHub</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VSCode" />
-      <br><sub><b>VSCode</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=elasticsearch" width="48" height="48" alt="Elasticsearch" />
-      <br><sub><b>Elasticsearch</b></sub>
-    </td>
-  </tr>
-</table>
+## Contato
 
-</div>
-
----
-
-## 🚀 Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔐 SaaS Controle de Acesso</h3>
-      <p>Reconhecimento facial + biometria Intelbras/BTMS para a <strong>Prefeitura de Bonito/MS</strong> com dashboards em tempo real.</p>
-      <img src="https://img.shields.io/badge/Vue.js-1a0533?style=flat-square&logo=vue.js&logoColor=4FC08D"/>
-      <img src="https://img.shields.io/badge/PHP-1a0533?style=flat-square&logo=php&logoColor=A855F7"/>
-      <img src="https://img.shields.io/badge/Biometria-7C3AED?style=flat-square&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Status-Em_produção-6D28D9?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎫 Vouchers Turísticos</h3>
-      <p>Modernização de sistema legado (anos 90) operando em <strong>3 municípios</strong>, reduzindo superlotação e crimes ambientais.</p>
-      <img src="https://img.shields.io/badge/Vue.js-1a0533?style=flat-square&logo=vue.js&logoColor=4FC08D"/>
-      <img src="https://img.shields.io/badge/PHP-1a0533?style=flat-square&logo=php&logoColor=A855F7"/>
-      <img src="https://img.shields.io/badge/MySQL-1a0533?style=flat-square&logo=mysql&logoColor=4479A1"/>
-      <img src="https://img.shields.io/badge/Status-Em_produção-6D28D9?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📖 Plataforma de Novels</h3>
-      <p>Leitura fluida com carregamento dinâmico para <strong>alto volume de conteúdo</strong> com foco total na experiência do leitor.</p>
-      <img src="https://img.shields.io/badge/Vue.js-1a0533?style=flat-square&logo=vue.js&logoColor=4FC08D"/>
-      <img src="https://img.shields.io/badge/Quasar-1a0533?style=flat-square&logo=quasar&logoColor=A855F7"/>
-      <img src="https://img.shields.io/badge/Status-Ativo-6D28D9?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 FAQ com IA <em>(em dev)</em></h3>
-      <p>Plataforma Q&A com <strong>LangChain + RAG</strong>, busca semântica e respostas contextualizadas com base em documentos.</p>
-      <img src="https://img.shields.io/badge/Python-1a0533?style=flat-square&logo=python&logoColor=F7DF1E"/>
-      <img src="https://img.shields.io/badge/LangChain-1a0533?style=flat-square&logo=chainlink&logoColor=A855F7"/>
-      <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Status-Em_desenvolvimento-A855F7?style=flat-square"/>
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Wendeladf&theme=midnight-purple&hide_border=true&ring=A855F7&fire=7C3AED&currStreakLabel=c084fc&background=0d0117&sideLabels=c084fc&dates=9333EA&currStreakNum=white&sideNums=white&locale=pt_BR" />
-
-</div>
-
----
-
-## 📈 Atividade
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Wendeladf&theme=tokyo-night&hide_border=true&area=true&area_color=7C3AED&line=A855F7&point=c084fc&color=c084fc&bg_color=0d0117)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 🎵 Ouvindo no Spotify
-
-<div align="center">
-
-<a href="https://spotify-github-profile.kittinanx.com/api/view?uid=p600uz1vz1vlujt56vdvpffwz&redirect=true">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=p600uz1vz1vlujt56vdvpffwz&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&bar_color_cover=true" />
-</a>
-
-</div>
-
----
-
-## 🟡 Pac-Man comendo meu histórico de contribuições
-
-<div align="center">
-  <sub>👾 Pac-Man e os fantasmas percorrem cada commit — e não param! 🟣</sub>
-  <br /><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wendeladf/Wendeladf/output/pacman-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wendeladf/Wendeladf/output/pacman-contribution-graph.svg" />
-    <img alt="pac-man comendo contribuições do github" src="https://raw.githubusercontent.com/Wendeladf/Wendeladf/output/pacman-contribution-graph.svg" />
-  </picture>
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=11,20,30&height=100&section=footer&text=Bora+construir+algo+incrível?&fontSize=20&fontColor=c084fc&fontAlignY=65&animation=fadeIn" />
-
-</div>
+- **E-mail:** [wendeladf13@gmail.com](mailto:wendeladf13@gmail.com)
+- **LinkedIn:** [Wendel Augusto Dias Ferreira](https://www.linkedin.com/in/wendel-augusto-dias-ferreira-b019b82b8/)
+- **Áreas de interesse:** desenvolvimento Full Stack, Front-end com Vue.js e integração de sistemas.
